@@ -146,7 +146,4 @@ If you have any questions about this Privacy Policy or the App's handling of inf
 
 **admin@jayten.net**
 JAYTEN LLC
-
-
-**admin@jayten.net**
 JAYTEN LLC
